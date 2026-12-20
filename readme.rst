@@ -50,16 +50,16 @@ While reverting all buffers may seem like a simple operation, this package handl
 
 - Reporting errors without this stopping other buffers from being reverted.
 
-- Undo data is cleared to prevent accidentally entering the previous buffers state while undoing.
+- Undo data is cleared to prevent accidentally entering the previous buffer's state while undoing.
 
-- Support for packages that restore undo data in packages such as
+- Support for packages that restore undo data such as
   `undo-fu-session <https://codeberg.org/ideasman42/emacs-undo-fu-session>`__.
 
-- When a buffers file no longer exists, the buffer is removed.
+- When a buffer's file no longer exists, the buffer is removed.
 
 
-Installations
-=============
+Installation
+============
 
 .. code-block:: elisp
 
