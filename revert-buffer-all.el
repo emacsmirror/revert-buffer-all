@@ -51,6 +51,8 @@
 
 Buffers which no longer exist are closed.
 
+Note that unsaved changes are discarded, without prompting.
+
 This can be useful when updating or checking out branches outside of Emacs.
 
 Return the number of buffers reloaded or closed."
@@ -82,7 +84,7 @@ Return the number of buffers reloaded or closed."
      (t
       (message "%s beginning with %d buffers..." message-prefix count)
       (pcase-dolist (`(,filename . ,buf) filename-and-buffer-list)
-        ;; Revert only buffers containing files, which are not modified;
+        ;; Revert only buffers containing files (including modified buffers);
         ;; do not try to revert non-file buffers such as '*Messages*'.
         (message format-text index count (round (* 100 (/ (float index) count))) filename)
 

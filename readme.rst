@@ -22,6 +22,10 @@ Usage
 When running ``revert-buffer-all``, all buffers are reverted without prompting.
 Progress is displayed in the message buffer as multiple large files can take some time.
 
+.. warning::
+
+   Unsaved changes are discarded, save any buffers you want to keep beforehand.
+
 Finally a summary message is shown, including the number of buffers that were reverted,
 buffers that were closed and any errors in the unlikely case there is an error reverting the buffer.
 
